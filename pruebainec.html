@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burrálgebra - Inecuaciones</title>
+  <link rel="stylesheet" href="estilosprueba.css">
+</head>
+<body>
+
+  <!-- === PANTALLA DE CARGA === -->
+  <div id="loader">
+    <img src="imagen_de_carga.png" alt="Cargando Burrálgebra...">
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logotipo.jpg" alt="Encabezado Burrálgebra">
+  </header>
+
+  <!-- NAV SUPERIOR -->
+  <nav class="top"></nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido">
+    <h2>Evaluación: Inecuaciones</h2>
+    <p>Selecciona la respuesta correcta en cada pregunta.</p>
+
+    <div class="preguntas">
+
+      <div class="pregunta" data-id="p1">
+        <p>1. ¿Qué es una inecuación?</p>
+        <label><input type="radio" name="p1" value="a"> a) Una igualdad algebraica</label>
+        <label><input type="radio" name="p1" value="b"> b) Una desigualdad con incógnita</label>
+        <label><input type="radio" name="p1" value="c"> c) Una expresión algebraica</label>
+        <label><input type="radio" name="p1" value="d"> d) Un sistema de ecuaciones</label>
+      </div>
+
+      <div class="pregunta" data-id="p2">
+        <p>2. ¿Cuál símbolo representa “mayor que”?</p>
+        <label><input type="radio" name="p2" value="a"> a) ≤</label>
+        <label><input type="radio" name="p2" value="b"> b) =</label>
+        <label><input type="radio" name="p2" value="c"> c) &gt;</label>
+        <label><input type="radio" name="p2" value="d"> d) &lt;</label>
+      </div>
+
+      <div class="pregunta" data-id="p3">
+        <p>3. Resuelve: x + 3 &gt; 7</p>
+        <label><input type="radio" name="p3" value="a"> a) x &gt; 4</label>
+        <label><input type="radio" name="p3" value="b"> b) x &lt; 4</label>
+        <label><input type="radio" name="p3" value="c"> c) x = 4</label>
+        <label><input type="radio" name="p3" value="d"> d) x ≥ 4</label>
+      </div>
+
+      <div class="pregunta" data-id="p4">
+        <p>4. Resuelve: 2x ≤ 10</p>
+        <label><input type="radio" name="p4" value="a"> a) x ≥ 5</label>
+        <label><input type="radio" name="p4" value="b"> b) x &lt; 5</label>
+        <label><input type="radio" name="p4" value="c"> c) x &gt; 5</label>
+        <label><input type="radio" name="p4" value="d"> d) x ≤ 5</label>
+      </div>
+
+      <div class="pregunta" data-id="p5">
+        <p>5. ¿Cuál es la solución de x − 2 ≥ 3?</p>
+        <label><input type="radio" name="p5" value="a"> a) x ≥ 1</label>
+        <label><input type="radio" name="p5" value="b"> b) x ≥ 5</label>
+        <label><input type="radio" name="p5" value="c"> c) x ≤ 5</label>
+        <label><input type="radio" name="p5" value="d"> d) x = 5</label>
+      </div>
+
+      <div class="pregunta" data-id="p6">
+        <p>6. ¿Qué sucede al multiplicar una inecuación por un número negativo?</p>
+        <label><input type="radio" name="p6" value="a"> a) No pasa nada</label>
+        <label><input type="radio" name="p6" value="b"> b) Se elimina la desigualdad</label>
+        <label><input type="radio" name="p6" value="c"> c) Se invierte el signo</label>
+        <label><input type="radio" name="p6" value="d"> d) Se hace igualdad</label>
+      </div>
+
+      <div class="pregunta" data-id="p7">
+        <p>7. Resuelve: −x &gt; 4</p>
+        <label><input type="radio" name="p7" value="a"> a) x &lt; −4</label>
+        <label><input type="radio" name="p7" value="b"> b) x &gt; −4</label>
+        <label><input type="radio" name="p7" value="c"> c) x = −4</label>
+        <label><input type="radio" name="p7" value="d"> d) x ≤ −4</label>
+      </div>
+
+      <div class="pregunta" data-id="p8">
+        <p>8. Resuelve: x/3 ≤ 2</p>
+        <label><input type="radio" name="p8" value="a"> a) x ≤ 3</label>
+        <label><input type="radio" name="p8" value="b"> b) x ≥ 6</label>
+        <label><input type="radio" name="p8" value="c"> c) x = 6</label>
+        <label><input type="radio" name="p8" value="d"> d) x ≤ 6</label>
+      </div>
+
+      <div class="pregunta" data-id="p9">
+        <p>9. ¿Cuál es la solución de 5 &lt; x?</p>
+        <label><input type="radio" name="p9" value="a"> a) x &lt; 5</label>
+        <label><input type="radio" name="p9" value="b"> b) x &gt; 5</label>
+        <label><input type="radio" name="p9" value="c"> c) x = 5</label>
+        <label><input type="radio" name="p9" value="d"> d) x ≤ 5</label>
+      </div>
+
+      <div class="pregunta" data-id="p10">
+        <p>10. ¿Cuál símbolo representa “menor o igual que”?</p>
+        <label><input type="radio" name="p10" value="a"> a) &gt;</label>
+        <label><input type="radio" name="p10" value="b"> b) ≥</label>
+        <label><input type="radio" name="p10" value="c"> c) ≤</label>
+        <label><input type="radio" name="p10" value="d"> d) &lt;</label>
+      </div>
+
+    </div>
+
+    <div class="botones">
+      <button onclick="calcularPuntaje()">Calcular puntaje</button>
+      <button onclick="mostrarRespuestas()">Mostrar respuestas correctas</button>
+      <button onclick="repetirPrueba()">Repetir prueba</button>
+      <button onclick="window.location.href='index.html'">Volver a la página principal</button>
+    </div>
+
+    <p id="puntaje" style="text-align:center; margin-top:12px; font-weight:bold;"></p>
+
+  </main>
+
+  <footer>© 2025 Burrálgebra | Sitio educativo</footer>
+
+  <script src="loader.js"></script>
+  <script src="mainpruebainec.js"></script>
+</body>
+</html>

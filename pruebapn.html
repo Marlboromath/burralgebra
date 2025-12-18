@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burrálgebra</title>
+  <link rel="stylesheet" href="estilosprueba.css">
+</head>
+<body>
+
+  <!-- === PANTALLA DE CARGA === -->
+  <div id="loader">
+    <img src="imagen_de_carga.png" alt="Cargando Burrálgebra...">
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </div>
+
+<!-- HEADER -->
+<header>
+  <img src="logotipo.jpg" alt="Encabezado Burrálgebra">
+</header>
+
+<main id="contenido">
+  <h2>Evaluación: Productos Notables</h2>
+  <p>Selecciona la respuesta correcta en cada pregunta.</p>
+
+  <div class="preguntas">
+
+    <div class="pregunta" data-id="p1">
+      <p>1. ¿Qué es un producto notable?</p>
+      <label><input type="radio" name="p1" value="a"> a) Una ecuación difícil</label>
+      <label><input type="radio" name="p1" value="b"> b) Una multiplicación algebraica con resultado conocido</label>
+      <label><input type="radio" name="p1" value="c"> c) Una suma de términos</label>
+      <label><input type="radio" name="p1" value="d"> d) Una factorización</label>
+    </div>
+
+    <div class="pregunta" data-id="p2">
+      <p>2. ¿Cuál es el desarrollo de (a + b)²?</p>
+      <label><input type="radio" name="p2" value="a"> a) a² + b²</label>
+      <label><input type="radio" name="p2" value="b"> b) a² + ab + b²</label>
+      <label><input type="radio" name="p2" value="c"> c) a² + 2ab + b²</label>
+      <label><input type="radio" name="p2" value="d"> d) 2a + 2b</label>
+    </div>
+
+    <div class="pregunta" data-id="p3">
+      <p>3. ¿Cuál es el desarrollo de (a − b)²?</p>
+      <label><input type="radio" name="p3" value="a"> a) a² − b²</label>
+      <label><input type="radio" name="p3" value="b"> b) a² − 2ab + b²</label>
+      <label><input type="radio" name="p3" value="c"> c) a² + 2ab + b²</label>
+      <label><input type="radio" name="p3" value="d"> d) a − b</label>
+    </div>
+
+    <div class="pregunta" data-id="p4">
+      <p>4. ¿Cuál es el resultado de (a + b)(a − b)?</p>
+      <label><input type="radio" name="p4" value="a"> a) a² + 2ab + b²</label>
+      <label><input type="radio" name="p4" value="b"> b) a² − 2ab + b²</label>
+      <label><input type="radio" name="p4" value="c"> c) a + b</label>
+      <label><input type="radio" name="p4" value="d"> d) a² − b²</label>
+    </div>
+
+    <div class="pregunta" data-id="p5">
+      <p>5. ¿Qué producto notable es (x + 3)²?</p>
+      <label><input type="radio" name="p5" value="a"> a) Diferencia de cuadrados</label>
+      <label><input type="radio" name="p5" value="b"> b) Cuadrado de un binomio</label>
+      <label><input type="radio" name="p5" value="c"> c) Binomio al cubo</label>
+      <label><input type="radio" name="p5" value="d"> d) Factor común</label>
+    </div>
+
+    <div class="pregunta" data-id="p6">
+      <p>6. Desarrolla: (x + 5)²</p>
+      <label><input type="radio" name="p6" value="a"> a) x² + 25</label>
+      <label><input type="radio" name="p6" value="b"> b) x² + 5x + 25</label>
+      <label><input type="radio" name="p6" value="c"> c) x² + 10x + 25</label>
+      <label><input type="radio" name="p6" value="d"> d) 2x + 10</label>
+    </div>
+
+    <div class="pregunta" data-id="p7">
+      <p>7. ¿Cuál es el resultado de (2x − 1)²?</p>
+      <label><input type="radio" name="p7" value="a"> a) 4x² − 1</label>
+      <label><input type="radio" name="p7" value="b"> b) 4x² − 2x + 1</label>
+      <label><input type="radio" name="p7" value="c"> c) 4x² + 1</label>
+      <label><input type="radio" name="p7" value="d"> d) 4x² − 4x + 1</label>
+    </div>
+
+    <div class="pregunta" data-id="p8">
+      <p>8. ¿Qué producto notable es (a + b)(a + b)?</p>
+      <label><input type="radio" name="p8" value="a"> a) Diferencia de cuadrados</label>
+      <label><input type="radio" name="p8" value="b"> b) Cuadrado de un binomio</label>
+      <label><input type="radio" name="p8" value="c"> c) Binomio al cubo</label>
+      <label><input type="radio" name="p8" value="d"> d) Factor común</label>
+    </div>
+
+    <div class="pregunta" data-id="p9">
+      <p>9. Desarrolla: (x − 4)(x + 4)</p>
+      <label><input type="radio" name="p9" value="a"> a) x² − 16</label>
+      <label><input type="radio" name="p9" value="b"> b) x² + 16</label>
+      <label><input type="radio" name="p9" value="c"> c) x² − 8x + 16</label>
+      <label><input type="radio" name="p9" value="d"> d) x² + 8x + 16</label>
+    </div>
+
+    <div class="pregunta" data-id="p10">
+      <p>10. ¿Cuál es el término central de (a + b)²?</p>
+      <label><input type="radio" name="p10" value="a"> a) a²</label>
+      <label><input type="radio" name="p10" value="b"> b) b²</label>
+      <label><input type="radio" name="p10" value="c"> c) 2ab</label>
+      <label><input type="radio" name="p10" value="d"> d) ab²</label>
+    </div>
+
+  </div>
+
+  <div class="botones">
+    <button onclick="calcularPuntaje()">Calcular puntaje</button>
+    <button onclick="mostrarRespuestas()">Mostrar respuestas correctas</button>
+    <button onclick="repetirPrueba()">Repetir prueba</button>
+    <button onclick="window.location.href='index.html'">Volver a la página principal</button>
+  </div>
+
+  <p id="puntaje" style="text-align:center; font-weight:bold;"></p>
+
+</main>
+
+<footer>© 2025 Burrálgebra | Sitio educativo</footer>
+
+<script src="loader.js"></script>
+<script src="mainpn.js"></script>
+
+</body>
+</html>

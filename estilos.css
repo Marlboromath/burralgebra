@@ -1,0 +1,328 @@
+/* ==== Estilo base ==== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+}
+
+header.top {
+    background-color: #5B1633;
+    display: flex;
+    gap: 25px;
+    padding: 10px;
+    width: 100%;
+    height: 37px;
+}
+/* === PANTALLA DE CARGA === */
+    #loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 0.8s ease, visibility 0.8s ease;
+    }
+
+    #loader img {
+      width: 260px;
+      height: auto;
+      margin-bottom: 40px;
+    }
+
+    .progress-container {
+      width: 60%;
+      height: 10px;
+      background-color: #ddd;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background-color: #4a0d1f;
+      transition: width 0.2s ease;
+    }
+
+    body.loaded #loader {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+/* ==== Header ==== */
+header img {
+    width: 200px;
+    height: 150px;
+}
+
+/* ==== Navegación superior ==== */
+nav.top {
+    background-color: #5B1633;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 12px;
+}
+
+nav.top a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #5B1633;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav.top a:hover {
+    background-color: #8e2c2c;
+    transform: scale(1.05);
+}
+
+/* ==== Contenedor principal ==== */
+.container {
+    display: flex;
+    flex: 1;
+    padding: 15px;
+    gap: 15px;
+}
+
+/* ==== Navegación lateral ==== */
+nav.side {
+    width: 240px;
+    background-color: #fff;
+    border-right: 2px solid #ccc;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav.side h3 {
+    color: #800000;
+    margin-top: 0;
+    font-weight: 600;
+}
+
+nav.side ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+nav.side li {
+    margin: 6px 0;
+    cursor: pointer;
+    color: #800000;
+    padding: 6px 8px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+nav.side li:hover {
+    background-color: #f5e4e4;
+}
+
+/* ==== Contenido principal ==== */
+main {
+    flex: 1;
+    padding: 18px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    color: #800000;
+    margin-top: 0;
+}
+
+.video-box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 200px;
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #555;
+    border-radius: 6px;
+}
+
+.formula {
+    font-family: "Courier New", monospace;
+    background-color: #f2f2f2;
+    padding: 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* ==== Footer ==== */
+footer {
+    background-color: #5B1633;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    border-top: 3px solid #a83232;
+    margin-top: auto;
+}
+
+/* ==== Pantalla de carga ==== */
+#pantalla-carga {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.6s ease;
+}
+
+#pantalla-carga p {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #ccc;
+  border-top-color: #5c2be6;
+  border-radius: 50%;
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+.form-contacto {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-contacto input,
+.form-contacto select,
+.form-contacto textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.form-contacto button {
+    background-color: #800000;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.form-contacto button:hover {
+    background-color: #a00000;
+}
+/* ==== Botón guinda para Pruebas ==== */
+.boton-guinda {
+    display: inline-block;
+    background-color: #4a0d1f; /* mismo guinda del menú */
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.boton-guinda:hover {
+    background-color: #ff2c2c;
+    transform: scale(1.05);
+}
+/* Forzar que los estilos del botón prevalezcan sobre estilos globales */
+a.boton-guinda {
+    all: unset;
+    display: inline-block;
+    background-color: #4a0d1f;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+a.boton-guinda:hover {
+    background-color: #ff2c2c;
+    transform: scale(1.05);
+}
+.encabezado {
+    display: grid;
+    grid-template-columns: auto 1fr auto; /* centro ocupa TODO */
+    align-items: center;
+    padding: 10px 20px;
+    background: #f5f5f5;
+}
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 110px;              /* ALTURA REAL DEL HEADER */
+    padding: 0 20px;
+    background: #f5f5f5;
+}
+
+/* Logos laterales */
+.logo.lateral {
+    height: 80px;
+    width: auto;
+}
+
+/* Logo central */
+.logo.centro {
+    height: 90px;              /* un poco más alto */
+    max-width: 100%;
+    flex: 1;                   /* ocupa TODO el espacio */
+    margin: 0 40px;
+    object-fit: contain;
+}

@@ -1,0 +1,168 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+/* === PANTALLA DE CARGA === */
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#loader img {
+  width: 260px;
+  height: auto;
+  margin-bottom: 40px;
+}
+
+.progress-container {
+  width: 60%;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #4a0d1f;
+  transition: width 0.2s ease;
+}
+
+body.loaded #loader {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* === HEADER === */
+header {
+  width: 100%;
+  height: 250px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* === NAV SUPERIOR === */
+nav.top {
+  background-color: #4a0d1f;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav.top a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav.top a:hover {
+  color: #ffdede;
+}
+
+/* === CONTENIDO === */
+main {
+  padding: 20px 15%;
+  background-color: #ffffff;
+  border-radius: 5px;
+  color: #333;
+}
+
+main h2 {
+  color: #4a0d1f;
+}
+
+.preguntas {
+  background-color: #fff8f9;
+  border: 1px solid #e0bfc5;
+  padding: 20px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.pregunta {
+  margin-bottom: 15px;
+}
+
+.pregunta p {
+  font-weight: bold;
+  color: #4a0d1f;
+}
+
+.pregunta label {
+  display: block;
+  margin-left: 10px;
+  color: #333;
+}
+
+.botones {
+  text-align: center;
+  margin-top: 25px;
+}
+
+button {
+  background-color: #4a0d1f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #741638;
+}
+
+.correcta {
+  background-color: #d1f7d1;
+}
+
+.incorrecta {
+  background-color: #ffd1d1;
+}
+
+#resultado {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #4a0d1f;
+  margin-top: 15px;
+}
+
+footer {
+  background-color: #4a0d1f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  margin-top: 40px;
+}

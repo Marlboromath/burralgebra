@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burrálgebra</title>
+  <link rel="stylesheet" href="estilosprueba.css">
+</head>
+<body>
+
+  <div id="loader">
+    <img src="imagen_de_carga.png" alt="Cargando Burrálgebra...">
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </div>
+
+<header>
+  <img src="logotipo.jpg" alt="Encabezado Burrálgebra">
+</header>
+
+<main id="contenido">
+  <h2>Evaluación: Factorización</h2>
+  <p>Selecciona la respuesta correcta en cada pregunta.</p>
+
+  <div class="preguntas">
+
+    <div class="pregunta" data-id="p1">
+      <p>1. ¿Qué significa factorizar una expresión algebraica?</p>
+      <label><input type="radio" name="p1" value="a"> a) Resolver una ecuación</label>
+      <label><input type="radio" name="p1" value="b"> b) Simplificar términos</label>
+      <label><input type="radio" name="p1" value="c"> c) Expresar como producto</label>
+      <label><input type="radio" name="p1" value="d"> d) Elevar al cuadrado</label>
+    </div>
+
+    <div class="pregunta" data-id="p2">
+      <p>2. ¿Cuál es el factor común de 6x + 9?</p>
+      <label><input type="radio" name="p2" value="a"> a) 9</label>
+      <label><input type="radio" name="p2" value="b"> b) 3</label>
+      <label><input type="radio" name="p2" value="c"> c) 6</label>
+      <label><input type="radio" name="p2" value="d"> d) x</label>
+    </div>
+
+    <div class="pregunta" data-id="p3">
+      <p>3. ¿Cómo se factoriza x² − 9?</p>
+      <label><input type="radio" name="p3" value="a"> a) (x − 9)(x + 1)</label>
+      <label><input type="radio" name="p3" value="b"> b) (x − 3)²</label>
+      <label><input type="radio" name="p3" value="c"> c) (x + 3)²</label>
+      <label><input type="radio" name="p3" value="d"> d) (x − 3)(x + 3)</label>
+    </div>
+
+    <div class="pregunta" data-id="p4">
+      <p>4. ¿Qué tipo de factorización es 4x² − 16?</p>
+      <label><input type="radio" name="p4" value="a"> a) Trinomio cuadrado perfecto</label>
+      <label><input type="radio" name="p4" value="b"> b) Factor común</label>
+      <label><input type="radio" name="p4" value="c"> c) Diferencia de cuadrados</label>
+      <label><input type="radio" name="p4" value="d"> d) Suma de cubos</label>
+    </div>
+
+    <div class="pregunta" data-id="p5">
+      <p>5. Factoriza: 5x² + 10x</p>
+      <label><input type="radio" name="p5" value="a"> a) 5(x + 2)</label>
+      <label><input type="radio" name="p5" value="b"> b) x(5x + 10)</label>
+      <label><input type="radio" name="p5" value="c"> c) 5x(x + 2)</label>
+      <label><input type="radio" name="p5" value="d"> d) 10(x² + x)</label>
+    </div>
+
+    <div class="pregunta" data-id="p6">
+      <p>6. ¿Cómo se factoriza x² + 5x + 6?</p>
+      <label><input type="radio" name="p6" value="a"> a) (x + 6)(x + 1)</label>
+      <label><input type="radio" name="p6" value="b"> b) (x + 2)(x + 3)</label>
+      <label><input type="radio" name="p6" value="c"> c) (x − 2)(x − 3)</label>
+      <label><input type="radio" name="p6" value="d"> d) (x + 5)(x + 1)</label>
+    </div>
+
+    <div class="pregunta" data-id="p7">
+      <p>7. ¿Qué tipo de trinomio es x² − 4x + 4?</p>
+      <label><input type="radio" name="p7" value="a"> a) Trinomio general</label>
+      <label><input type="radio" name="p7" value="b"> b) Diferencia de cuadrados</label>
+      <label><input type="radio" name="p7" value="c"> c) Trinomio cuadrado perfecto</label>
+      <label><input type="radio" name="p7" value="d"> d) Suma de cubos</label>
+    </div>
+
+    <div class="pregunta" data-id="p8">
+      <p>8. Factoriza: 9x² − 25</p>
+      <label><input type="radio" name="p8" value="a"> a) (9x − 25)(x + 1)</label>
+      <label><input type="radio" name="p8" value="b"> b) (3x − 5)²</label>
+      <label><input type="radio" name="p8" value="c"> c) (3x − 5)(3x + 5)</label>
+      <label><input type="radio" name="p8" value="d"> d) (x − 5)(x + 5)</label>
+    </div>
+
+    <div class="pregunta" data-id="p9">
+      <p>9. ¿Cuál es el primer paso al factorizar?</p>
+      <label><input type="radio" name="p9" value="a"> a) Resolver la ecuación</label>
+      <label><input type="radio" name="p9" value="b"> b) Elevar al cuadrado</label>
+      <label><input type="radio" name="p9" value="c"> c) Buscar factor común</label>
+      <label><input type="radio" name="p9" value="d"> d) Sustituir valores</label>
+    </div>
+
+    <div class="pregunta" data-id="p10">
+      <p>10. Factoriza: x² − x − 6</p>
+      <label><input type="radio" name="p10" value="a"> a) (x − 3)(x + 2)</label>
+      <label><input type="radio" name="p10" value="b"> b) (x + 3)(x − 2)</label>
+      <label><input type="radio" name="p10" value="c"> c) (x − 1)(x + 6)</label>
+      <label><input type="radio" name="p10" value="d"> d) (x + 1)(x − 6)</label>
+    </div>
+
+  </div>
+
+  <div class="botones">
+    <button onclick="calcularPuntaje()">Calcular puntaje</button>
+    <button onclick="mostrarRespuestas()">Mostrar respuestas correctas</button>
+    <button onclick="repetirPrueba()">Repetir prueba</button>
+    <button onclick="window.location.href='index.html'">Volver a la página principal</button>
+  </div>
+
+  <p id="puntaje" style="text-align:center; font-weight:bold;"></p>
+
+</main>
+
+<footer>© 2025 Burrálgebra | Sitio educativo</footer>
+
+<script src="loader.js"></script>
+<script src="mainpruebaf.js"></script>
+</body>
+</html>

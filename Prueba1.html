@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burrálgebra</title>
+  <link rel="stylesheet" href="estilosprueba.css">
+</head>
+<body>
+
+  <!-- === PANTALLA DE CARGA === -->
+  <div id="loader">
+    <img src="imagen_de_carga.png" alt="Cargando Burrálgebra...">
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logotipo.jpg" alt="Encabezado Burrálgebra">
+  </header>
+
+  <!-- NAV SUPERIOR -->
+  <nav class="top"></nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido">
+    <h2>Evaluación: Números Reales</h2>
+    <p>Selecciona la respuesta correcta en cada pregunta.</p>
+
+    <div class="preguntas">
+
+      <div class="pregunta" data-id="p1">
+        <p>1. ¿Cuál de los siguientes números no es real?</p>
+        <label><input type="radio" name="p1" value="a"> a) 7</label>
+        <label><input type="radio" name="p1" value="b"> b) -2.3</label>
+        <label><input type="radio" name="p1" value="c"> c) √2</label>
+        <label><input type="radio" name="p1" value="d"> d) √(-4)</label>
+      </div>
+
+      <div class="pregunta" data-id="p2">
+        <p>2. ¿Cuál es el inverso aditivo de 5?</p>
+        <label><input type="radio" name="p2" value="a"> a) 1/5</label>
+        <label><input type="radio" name="p2" value="b"> b) -5</label>
+        <label><input type="radio" name="p2" value="c"> c) 0</label>
+        <label><input type="radio" name="p2" value="d"> d) 5</label>
+      </div>
+
+      <div class="pregunta" data-id="p3">
+        <p>3. ¿Cuál de los siguientes números es irracional?</p>
+        <label><input type="radio" name="p3" value="a"> a) 0.5</label>
+        <label><input type="radio" name="p3" value="b"> b) 3/4</label>
+        <label><input type="radio" name="p3" value="c"> c) π</label>
+        <label><input type="radio" name="p3" value="d"> d) -2</label>
+      </div>
+
+      <div class="pregunta" data-id="p4">
+        <p>4. ¿Cuál de los siguientes números es entero?</p>
+        <label><input type="radio" name="p4" value="a"> a) -7</label>
+        <label><input type="radio" name="p4" value="b"> b) 0.4</label>
+        <label><input type="radio" name="p4" value="c"> c) 3/8</label>
+        <label><input type="radio" name="p4" value="d"> d) √3</label>
+      </div>
+
+      <div class="pregunta" data-id="p5">
+        <p>5. El conjunto de los números reales (ℝ) incluye:</p>
+        <label><input type="radio" name="p5" value="a"> a) Solo los enteros</label>
+        <label><input type="radio" name="p5" value="b"> b) Racionales e irracionales</label>
+        <label><input type="radio" name="p5" value="c"> c) Solo los positivos</label>
+        <label><input type="radio" name="p5" value="d"> d) Solo los naturales</label>
+      </div>
+
+      <div class="pregunta" data-id="p6">
+        <p>6. El número 0 pertenece al conjunto de:</p>
+        <label><input type="radio" name="p6" value="a"> a) Naturales</label>
+        <label><input type="radio" name="p6" value="b"> b) Enteros</label>
+        <label><input type="radio" name="p6" value="c"> c) Irracionales</label>
+        <label><input type="radio" name="p6" value="d"> d) Ninguno</label>
+      </div>
+
+      <div class="pregunta" data-id="p7">
+        <p>7. El resultado de (-3)² es:</p>
+        <label><input type="radio" name="p7" value="a"> a) -9</label>
+        <label><input type="radio" name="p7" value="b"> b) 9</label>
+        <label><input type="radio" name="p7" value="c"> c) -6</label>
+        <label><input type="radio" name="p7" value="d"> d) 3</label>
+      </div>
+
+      <div class="pregunta" data-id="p8">
+        <p>8. Si x = -4, ¿cuál es el valor de |x|?</p>
+        <label><input type="radio" name="p8" value="a"> a) -4</label>
+        <label><input type="radio" name="p8" value="b"> b) 4</label>
+        <label><input type="radio" name="p8" value="c"> c) 0</label>
+        <label><input type="radio" name="p8" value="d"> d) -8</label>
+      </div>
+
+      <div class="pregunta" data-id="p9">
+        <p>9. ¿Cuál de los siguientes es un número racional?</p>
+        <label><input type="radio" name="p9" value="a"> a) √5</label>
+        <label><input type="radio" name="p9" value="b"> b) π</label>
+        <label><input type="radio" name="p9" value="c"> c) 7/3</label>
+        <label><input type="radio" name="p9" value="d"> d) √2</label>
+      </div>
+
+      <div class="pregunta" data-id="p10">
+        <p>10. ¿Qué tipo de número es el 0.333... (repetido)?</p>
+        <label><input type="radio" name="p10" value="a"> a) Irracional</label>
+        <label><input type="radio" name="p10" value="b"> b) Entero</label>
+        <label><input type="radio" name="p10" value="c"> c) Racional</label>
+        <label><input type="radio" name="p10" value="d"> d) Natural</label>
+      </div>
+
+    </div>
+
+    <div class="botones">
+      <button onclick="calcularPuntaje()">Calcular puntaje</button>
+      <button onclick="mostrarRespuestas()">Mostrar respuestas correctas</button>
+      <button onclick="repetirPrueba()">Repetir prueba</button>
+      <button onclick="window.location.href='index.html'">Volver a la página principal</button>
+    </div>
+
+    <!-- punto visible para mostrar puntaje -->
+    <p id="puntaje" style="text-align:center; margin-top:12px; font-weight:bold;"></p>
+
+    <div id="resultado"></div>
+  </main>
+
+  <footer>© 2025 Burrálgebra | Sitio educativo</footer>
+
+  <!-- SCRIPTS: loader primero, luego mainprueba -->
+  <script src="loader.js"></script>
+  <script src="mainprueba.js"></script>
+</body>
+</html>

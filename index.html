@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burrálgebra</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- === PANTALLA DE CARGA === -->
+<div id="loader">
+    <img src="imagen_de_carga.png" alt="Cargando Burrálgebra...">
+    <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+</div>
+
+<header class="encabezado">
+    <img src="IPN-Logo.png" class="logo lateral">
+    <img src="imgh.jpg" class="logo centro">
+    <img src="Cecyt3.png" class="logo lateral">
+</header>
+
+
+
+<!-- MENÚ SUPERIOR -->
+<nav class="top">
+    <a href="#" data-section="temas">Temas</a>
+    <a href="#" data-section="pruebas">Pruebas</a>
+    <a href="#" data-section="apoyos">Apoyos</a>
+</nav>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<div class="container">
+    <nav class="side" id="menu-lateral">
+        <h3>Selecciona una sección del menú superior</h3>
+    </nav>
+
+    <main id="contenido">
+        <h2>Bienvenido a Burrálgebra</h2>
+        <p>Selecciona un apartado del menú superior para comenzar.</p>
+    </main>
+</div>
+
+ <div style="width:850px; margin:auto; overflow:auto;">
+
+    <!-- IMAGEN -->
+    <div style="float:left; width:300px;">
+        <img src="IMAGENES/NUMEROS_RACIONALES.webp" style="width:100%;">
+    </div>
+
+<form action="guardar_contacto.php" method="POST">
+
+
+    <!-- COLUMNA 1 -->
+    <div style="float:left; width:250px; margin-left:20px;">
+        <h2>Contacto</h2>
+
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre" style="width:100%;" required><br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" name="correo" style="width:100%;" required>
+    </div>
+
+    <!-- COLUMNA 2 -->
+    <div style="float:left; width:250px; margin-left:20px;">
+        <label>Tipo de usuario:</label><br>
+        <select name="tipo_usuario" style="width:100%;" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Alumno">Alumno</option>
+            <option value="Docente">Docente</option>
+        </select><br><br>
+
+        <label>Mensaje:</label><br>
+        <textarea name="mensaje" rows="4" style="width:100%;" required></textarea>
+
+        <button type="submit"> Enviar Mensaje </button>
+    </div>
+
+    </form>
+
+</div>
+
+
+<footer>
+
+        © 2025 Burrálgebra | Sitio educativo
+
+   <a href="https://www.youtube.com" target="_blank">
+        <img src="youtube.png" class="icono-youtube" alt="YouTube" height="100">
+    </a>
+
+
+
+    </footer>
+
+<!-- SCRIPTS -->
+<script src="loader.js"></script>
+<script src="unidades.js"></script>
+<script src="main.js"></script>
+
+<script>
+fetch("info.html")
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("contenido").innerHTML += data;
+    });
+</script>
+
+</body>
+</html>
